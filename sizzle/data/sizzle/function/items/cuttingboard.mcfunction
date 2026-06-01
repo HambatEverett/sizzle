@@ -1,0 +1,1 @@
+summon item ~ ~ ~ {Item:{id:"minecraft:cat_spawn_egg",count:1,components:{"minecraft:entity_data":{id:"minecraft:marker",Tags:["cutspawn"]},"minecraft:item_model":"sizzle:cbitem","minecraft:item_name":"Cutting Board"}}}

@@ -1,0 +1,1 @@
+give @s structure_block[item_model="sizzle:cakeslice",item_name="Slice of Cake",consumable={consume_seconds:1.6},food={nutrition:2,saturation:0.4},rarity="common"] 1

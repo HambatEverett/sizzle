@@ -1,0 +1,1 @@
+give @s iron_sword[item_name="Kitchen Knife",item_model="sizzle:knife",custom_data={knife:1b},attribute_modifiers=[{id:"attack_speed",type:"attack_speed",amount:1,operation:"add_value",slot:"mainhand"}]] 1

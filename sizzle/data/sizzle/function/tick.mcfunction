@@ -1,0 +1,2 @@
+execute as @e[type=marker,tag=cutspawn] at @s run function sizzle:blocks/cutboard/summon
+execute as @e[type=interaction,tag=cutboard] if data entity @s attack run function sizzle:blocks/cutboard/despawn

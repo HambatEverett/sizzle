@@ -1,0 +1,1 @@
+give @s command_block[food={nutrition:4,saturation:6},item_name="Glowberry Jam Toast",consumable={consume_seconds:1.6,on_consume_effects:[{type:"minecraft:apply_effects",effects:[{id:"minecraft:glowing",amplifier:0,duration:100,show_particles:0b,show_icon:1b,ambient:0b}],probability:0.4}]},item_model="sizzle:gbtoast",rarity="common"] 1

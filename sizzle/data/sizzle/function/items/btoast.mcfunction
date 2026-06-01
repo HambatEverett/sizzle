@@ -1,0 +1,1 @@
+give @s command_block[food={nutrition:4,saturation:4},item_name="Sweetberry Jam Toast",consumable={consume_seconds:1.6},item_model="sizzle:btoast",rarity="common"] 1
