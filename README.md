@@ -1,0 +1,2 @@
+# sizzle
+mc cooking datapack
